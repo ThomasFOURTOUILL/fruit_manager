@@ -1,10 +1,13 @@
-inventaire = {
-    "bananes": 120,
-    "mangues": 85,
-    "ananas": 45,
-    "noix de coco": 60,
-    "papayes": 30
-}
+import json
+
+def ouvrir_inventaire(inventaire):
+    with open(inventaire, 'r', encoding="utf-8") as fichier:
+        inventaire = json.load(fichier)
+        return inventaire
+
+def ecrire_invetaire(inventaire):
+    with open(inventaire, 'w', encoding="utf-8") as fichier:
+        inventaire = json.dump(inventaire, fichier, indent=4, ensure_ascii=False)
 
 def afficher_inventaire(inventaire):
     print("Inventaire actuel :")
