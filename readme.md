@@ -1,0 +1,1 @@
+Bienvenue sur **fruit-Manager**, un gestionnaire de plantation exotique pour gérer votre plantation de fruits !
